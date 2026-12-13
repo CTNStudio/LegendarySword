@@ -8,15 +8,6 @@
             }
         },
         "components": {
-        "minecraft:geometry": {
-                "identifier": "minecraft:geometry.full_block"
-            },
-            "minecraft:material_instances": {
-                "*": {
-                    "texture": "legendary_sword:legendary_block",
-                    "render_method": "blend"
-                }
-            },
             "minecraft:destructible_by_mining": {
                 "seconds_to_destroy": 166,
                 "item_specific_speeds": [

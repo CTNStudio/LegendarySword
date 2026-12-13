@@ -49,7 +49,7 @@
                     },
                     {
                         "items": [
-                            "hero_sword_lv2"
+                            "legendary_sword:hero_sword_lv2"
                         ],
                         "repair_amount": "context.other->query.remaining_durability+0.04*context.other->query.max_durability"
                     }

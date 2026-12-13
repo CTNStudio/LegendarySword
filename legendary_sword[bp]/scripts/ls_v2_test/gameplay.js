@@ -1,6 +1,8 @@
 import { world, system, ItemStack, CustomComponentParameters } from "@minecraft/server";
 import { ActionFormData, ActionFormResponse, MessageFormData, MessageFormResponse, ModalFormData, ModalFormResponse } from "@minecraft/server-ui";
+import { showTasksIndex } from "../ls_v3_test_lets_split_script/tasks/task_ui.js"
 
+/*
 //Task import registry
 const hy2Tasks= [
 {
@@ -27,6 +29,7 @@ const hy3Tasks= [
     task: 5
   }
 ]
+*/
 
 //Article and task data
 const ArticleData = [
@@ -36,6 +39,7 @@ const ArticleData = [
 }
 ]
 
+/*
 const TaskData = [
 {
   chapter_id: 1,
@@ -393,6 +397,7 @@ const TaskData = [
     }
   ]
 }]
+*/
 
 function randomInteger(min, max) {
   return Math.floor(Math.random() * (max - min + 1)) + min;
@@ -441,7 +446,7 @@ function giveLoot(player,loot){
 }
 
 //Menu
-function showMenuIndex(player){
+export function showMenuIndex(player){
   let menuPage=new ActionFormData();
   let trinket = player.getDynamicProperty("legendary_sword:trinket");
   let trinketName={
@@ -586,6 +591,7 @@ function showArticle(player,article){
   })
 }
 
+/*
 function showImportTask(player){
   let importTaskPage=new ModalFormData();
   const sourceList=["%ls.text.importHy3","%ls.text.importHy2"];
@@ -866,6 +872,7 @@ world.afterEvents.playerSpawn.subscribe((event)=>{
     player.addTag("ls:claimed_task_book")
   }
 })
+*/
 
 world.afterEvents.itemUse.subscribe((event)=>{
   const player=event.source;
