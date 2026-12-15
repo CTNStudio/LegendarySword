@@ -1,8 +1,8 @@
 import { giveAward, checkTasks } from "./task_api.js";
 import { TaskData } from "./task_data.js";
-import { ActionFormData, ActionFormResponse, MessageFormData, MessageFormResponse, ModalFormData, ModalFormResponse } from "@minecraft/server-ui";
+import { ActionFormData, MessageFormData } from "@minecraft/server-ui";
 import { showImportTask } from "./task_migrate/migrate.js";
-import { showMenuIndex } from "../../ls_v2_test/gameplay.js";
+import { showMenuIndex } from "../ui.js";
 
 export function showTasksIndex(player){
   let tasksIndexPage=new ActionFormData();

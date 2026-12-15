@@ -1,4 +1,5 @@
-import { world, system, ItemStack, CustomComponentParameters } from "@minecraft/server";
+import { world } from "@minecraft/server";
+import { giveItem } from "../basic_api.js";
 
 world.afterEvents.playerSpawn.subscribe((event)=>{
   if(!event.initialSpawn) return;

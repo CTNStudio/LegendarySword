@@ -1,6 +1,6 @@
 //core
 pack.name=Legendary Sword·The Sealed Legend·Resource Pack
-pack.description=Resource pack of Legendary Sword·The Sealed Legend | Trail 2.0.0-alpha.7
+pack.description=Resource pack of Legendary Sword·The Sealed Legend | Trail 2.0.0-alpha.8
 ls.text.task_group.minecraft=§d[Main·Chapter I]§rMinecraft
 ls.text.task_group_introduction.minecraft=Lucid waters and lush mountains are the beginning of a new journey.
 ls.text.task_group.explore=§d[Main·Chapter II]§rExplore the World
@@ -68,7 +68,7 @@ ls.text.MenuIndex.2=It seems someone forgot it here, and you found it and picked
 ls.text.menu.tasks=Tasks
 ls.text.menu.articles=Forgotten Travelogues
 ls.text.menu.copyright=Copyright Notice
-ls.text.menu.update=Release Note-v2.0.0-alpha.7
+ls.text.menu.update=Release Note-v2.0.0-alpha.8
 ls.text.articlesTitle=Forgotten Travelogues
 ls.text.no_articles=These words have faded into the long river of history, perhaps still hidden somewhere in the world...
 ls.text.articles=Words lost in the long river of time
@@ -126,10 +126,10 @@ ls.text.copyright.32=
 ls.text.copyright.33=All §l§bartistic§r resources involved in this project (including but not limited to §etextures, models, sound effects, music, UI assets, illustrations, visual effects, animations§r, etc.) are exclusively owned by §eCTN Studio§r and its creators under copyright law, and do not fall under the aforementioned open-source license.
 ls.text.copyright.34=No individual or entity may reproduce, modify, distribute, commercially use, or re-use the above artistic resources without the written permission of CTN Studio.
 ls.text.update.1=§o§eThe current version is a §c§l§otrail§r§e§o version, which may contain bugs. Please remember to backup your save.§r
-ls.text.update.2=The current version is §bv2.0.0-alpha.7§r, bringing the following changes:
+ls.text.update.2=The current version is §bv2.0.0-alpha.8§r, bringing the following changes:
 ls.text.update.3=§lChanges§r
-ls.text.update.4=· Added Tripling Quiver
-ls.text.update.5=· Added trinket-related tasks §oWearable Power
+ls.text.update.4=· Split the existing scripts
+ls.text.update.5=· Fixed some known issues
 ls.text.update.6= 
 ls.text.update.7==Please visit "Tencent Channel - CTN Club (pd09459981) - Other Works" or join QQ group 631065058 to get updates and report issues.
 action.interact.legendary_sword:forgotten_book=Open Menu
